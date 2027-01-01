@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Project folder prompt",
+    "description": "Prompts for a project folder the first time a new session writes files. Type a folder name and choose \"Create folder & continue\" to create it under the session's working directory, or choose \"Choose existing folder…\" to pick an existing folder (the system folder picker on desktop, an in-app browser where available). The chosen folder becomes that session's working directory and the model is told to use relative paths so files land in this project. Every new session is asked once; \"Cancel\" stops the current write and the next write asks again. Absolute paths outside the chosen folder are rejected on every later file change with a retry hint. The dialog requires the DeepSeek Harness Web GUI (desktop app or web page): without a connected Web client the write is refused rather than allowed. Only ordinary sessions created after the plugin has loaded are asked; resumed, forked, subagent and side sessions are not. It does not change the sandbox root or the folder used by other sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}
